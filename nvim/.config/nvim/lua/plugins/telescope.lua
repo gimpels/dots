@@ -67,7 +67,7 @@ return {
             path = "%:p:h",
             previewer = false,
             grouped = true,
-            hijack_netrw = true,
+            hijack_netrw = false,
             layout_config = { height = 0.4 },
             hidden = { file_browser = true, folder_browser = true },
             mappings = {
